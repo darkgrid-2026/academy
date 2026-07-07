@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --color-brand-carbon: #282829;
+  --color-brand-lime: #D4FF00;
+  --color-brand-darkbg: #121213;
+  --color-brand-panel: #1e1e1f;
+  --color-brand-accent: #D4FF00;
+}
+
+/* Custom global styles for pricing calculator */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #121213;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism utility classes */
+.glass-panel {
+  background: rgba(40, 40, 41, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-hover {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(40, 40, 41, 0.6);
+  border-color: rgba(212, 255, 0, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-input {
+  background: rgba(18, 18, 19, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  transition: all 0.15s ease-in-out;
+}
+.glass-input:focus {
+  outline: none;
+  border-color: #D4FF00;
+  box-shadow: 0 0 0 1px #D4FF00;
+  background: rgba(18, 18, 19, 0.7);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 255, 0, 0.4);
+}
+

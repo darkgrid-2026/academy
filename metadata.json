@@ -1,0 +1,6 @@
+{
+  "name": "Pricing Calculator",
+  "description": "Herramienta profesional de cálculo de precios y márgenes financieros para programas de capacitación de DARKGRID.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
